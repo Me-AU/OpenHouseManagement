@@ -1,8 +1,8 @@
 # Open House Management Platform
 
-At NUST SEECS, final-year project evaluation involves more than collecting scores. Evaluators need to state preferences and find their assigned projects. Student groups need to maintain the project details those evaluators see.
+My team and I built a Laravel and Blade application for final-year project evaluation at NUST SEECS. Student groups maintain their project details, administrators assign locations and evaluators can record preferences, find assigned projects and submit scores.
 
-My team and I designed and implemented these workflows in Laravel and Blade. The [routes](routes/web.php) show how each role reaches its part of the application.
+I worked on the design and implementation across these roles. The [application routes](routes/web.php) show how the workflows fit together.
 
 | Role | Work in the application |
 |---|---|
