@@ -1,6 +1,6 @@
 # Open House Management Platform
 
-A Laravel and Blade project for coordinating parts of the NUST SEECS final-year project evaluation workflow.
+I worked with my team on how students, project groups, evaluators and administrators would coordinate final-year project evaluations at NUST SEECS. We built the workflows in Laravel and Blade. The evaluator’s path runs from setting preferences to opening an assigned project and submitting a score.
 
 | Role | Work in the application |
 |---|---|
