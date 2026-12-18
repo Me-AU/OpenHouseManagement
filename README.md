@@ -1,6 +1,6 @@
 # Open House Management Platform
 
-My team and I built a Laravel and Blade application for final-year project evaluation at NUST SEECS. I worked on the design and implementation of the workflows for students, project groups, administrators and evaluators.
+For final-year project evaluation at NUST SEECS, students maintain project records while evaluators choose preferences and score assigned work. My team and I designed and built those workflows in Laravel and Blade. This walkthrough covers the team project as implemented in this repository.
 
 To follow an evaluation, start with the [preference form](resources/views/evaluator/preferences.blade.php). An evaluator records preferences there, checks the [assigned projects](resources/views/evaluator/assigned_projects.blade.php) and submits a score for a specific project. The [application routes](routes/web.php) separate these actions from edits to the project itself.
 
