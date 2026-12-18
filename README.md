@@ -1,6 +1,6 @@
 # Open House Management Platform
 
-At NUST SEECS Open House, evaluators indicate which final-year projects they want to review. They score the projects assigned to them. My team and I built the Laravel and Blade workflows for preferences, assignments and scoring, alongside tools for students to maintain project details.
+At NUST SEECS Open House, evaluators indicate which final-year projects they prefer to review, then score the projects assigned to them. My team and I built the Laravel and Blade workflows for recording preferences, reviewing assignments and submitting scores. Project groups could maintain their own project details throughout the process.
 
 To follow an evaluation, start with the [preference form](resources/views/evaluator/preferences.blade.php). An evaluator records preferences there, checks the [assigned projects](resources/views/evaluator/assigned_projects.blade.php) and submits a score for a specific project. The [application routes](routes/web.php) separate these actions from edits to the project itself.
 
